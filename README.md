@@ -16,7 +16,7 @@ shahriar0999/shahriar0999 is a ✨ special ✨ repository because its README.md 
 - 👨‍💻 I enjoy combining **business knowledge** with **data-driven solutions**
 - 💡 **Unique Journey:** Started with Accounting, now I crunch data with ML
 - 📫 How to reach me: **X (Twitter) DM**
-- 😄 Pronouns: **Sigma**
+- 😄 Pronouns: **Shahriar**
 - ⚡ Fun fact: **From Balance Sheets to Neural Networks!** 🧮➡️🤖
 
 ---
